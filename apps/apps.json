@@ -3,5 +3,64 @@
     "name": "Pietro Store",
     "developer": "Pietro Schiavinato"
   },
-  "apps": []
+  "apps": [
+    {
+      "id": "mundo-do-dudu",
+      "name": "O Mundo do Dudu",
+      "category": "Educação",
+      "icon": "apps/mundo-do-dudu/icon.png",
+      "color": "#3b82f6",
+      "featured": true,
+      "shortDescription": "Um mundo 3D fofinho para os pequenos explorarem com toques.",
+      "description": "Um brinquedo digital para crianças a partir de 1 ano e 4 meses. O Dudu, a cachorrinha Luci e uma turma de bichos vivem num mundo 3D macio e colorido que a criança explora só tocando nas coisas.\n\nDo Quintal dá para ir à Fazenda, entrar na árvore da coruja, visitar a Casa da Vovó, pintar no Estúdio de Cores, brincar com as vogais e mergulhar no Fundo do Mar. Tudo fala, pula e reage ao toque.\n\nSem menus, sem fases e sem derrota: cada brincadeira pode ser repetida quantas vezes a criança quiser. Os jogos (contar, achar a cor, esconde-esconde, partes do corpo) aparecem sozinhos, com instruções por voz e nada para ler.\n\n100% offline: sem internet, sem anúncios, sem compras e sem coleta de dados.",
+      "whatsNew": "Estúdio de cores mais limpo, Quintal mais largo para arrastar, e o portal de volta agora mostra a figura do lugar para onde leva (segure para voltar).",
+      "tags": ["Infantil", "Offline", "Sem anúncios", "3D", "Tablet"],
+      "version": "0.3-quintal",
+      "versionCode": 2,
+      "packageName": "com.mundododudu",
+      "updated": "2026-12-19",
+      "minAndroid": "8.0",
+      "ageRating": "Livre",
+      "apk": "apps/mundo-do-dudu/mundo-do-dudu.apk",
+      "sha256": "689900004015a9d69bd19beb9f490b3b5e505363aa911d87ae1ffa866d577b06"
+    },
+    {
+      "id": "folio",
+      "name": "Folio",
+      "category": "Produtividade",
+      "icon": "apps/folio/icon.png",
+      "color": "#3949ab",
+      "featured": true,
+      "shortDescription": "Seus documentos. Sempre com você.",
+      "description": "Guarde RG, CPF, CNH, carteirinha do plano de saúde, carteira de vacinação, certidões e outros documentos da família inteira no celular, organizados por pessoa.\n\nFotografe o documento e o recorte é feito por IA, no próprio aparelho. As palavras escritas no documento são lidas automaticamente para a busca: procure por nome, número ou tipo.\n\nLembretes de vencimento avisam 30 dias antes, 7 dias antes e no dia em que um documento vence.\n\nSegurança em primeiro lugar: fotos e informações são criptografadas (AES-256) com uma chave protegida pelo hardware do Android, liberada só com sua digital, rosto ou bloqueio de tela. O Folio se bloqueia sozinho depois de 1 minuto em segundo plano e impede capturas de tela. Não há nuvem: nada sai do seu celular.",
+      "whatsNew": "Versão 1.2.",
+      "tags": ["Documentos", "Família", "Criptografia", "Sem nuvem"],
+      "version": "1.2",
+      "versionCode": 3,
+      "packageName": "app.folio",
+      "updated": "2026-12-18",
+      "minAndroid": "11",
+      "apk": "apps/folio/folio.apk",
+      "sha256": "e01449bcf27283e018b7f67accad43bba8c33d801344251115e10411b82a1960"
+    },
+    {
+      "id": "venom",
+      "name": "Venom Frases",
+      "category": "Entretenimento",
+      "icon": "apps/venom/icon.svg",
+      "color": "#111111",
+      "featured": true,
+      "shortDescription": "Dê voz à sua fantasia de Venom pela caixinha de som na cabeça.",
+      "description": "Feito para fantasias de Venom com uma caixinha de som Bluetooth escondida na cabeça: o app se conecta à caixinha e faz o Venom falar de verdade. Ideal para festas à fantasia, Halloween e eventos.\n\nToque numa frase e o Venom fala na hora. No modo aleatório ele solta frases sozinho de tempos em tempos e às vezes puxa o ar antes de falar, com uma respiração de fundo ameaçadora sempre ligada.\n\nSegure o microfone para falar como Venom: sua voz sai pela caixinha transformada na voz do monstro, com a intensidade que você escolher.\n\nTambém dá para importar seus próprios áudios e músicas e criar frases novas com a ElevenLabs (cole a sua chave de API nas configurações).",
+      "whatsNew": "Primeira versão na Pietro Store.",
+      "tags": ["Fantasia", "Bluetooth", "Festa", "Halloween", "Modulador de voz"],
+      "version": "1.0",
+      "versionCode": 1,
+      "packageName": "com.venomboard",
+      "updated": "2026-12-19",
+      "minAndroid": "8.0",
+      "apk": "apps/venom/venom-frases.apk",
+      "sha256": "39692db6aef36431177073402ea6844a8120c52b1f79862f13610454bcdc7dce"
+    }
+  ]
 }

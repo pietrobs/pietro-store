@@ -353,3 +353,154 @@ img { display: block; }
   .actions .btn-primary { flex: 1; }
   .shots img { height: 240px; }
 }
+
+/* =========================================================
+   Movimento: transições entre páginas, ripple, entradas
+   ========================================================= */
+
+/* Transição entre páginas (View Transitions entre documentos):
+   o ícone do card "voa" até o ícone grande da página do app. */
+@view-transition { navigation: auto; }
+
+::view-transition-group(*) {
+  animation-duration: .5s;
+  animation-timing-function: cubic-bezier(.2, .8, .2, 1);
+}
+::view-transition-old(root) { animation: .28s cubic-bezier(.4, 0, 1, 1) both page-out; }
+::view-transition-new(root) { animation: .42s cubic-bezier(0, 0, .2, 1) .06s both page-in; }
+
+@keyframes page-out { to { opacity: 0; transform: scale(.98); filter: blur(4px); } }
+@keyframes page-in  { from { opacity: 0; transform: translateY(18px); } }
+
+/* Ripple (efeito de toque do Material) */
+.ripple { position: relative; overflow: hidden; isolation: isolate; }
+.ripple-wave {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background: currentColor;
+  opacity: .18;
+  transform: scale(0);
+  animation: ripple .6s cubic-bezier(.2, .8, .2, 1) forwards;
+  z-index: -1;
+}
+@keyframes ripple { to { transform: scale(1); opacity: 0; } }
+
+/* Cards: entrada em cascata, elevação ao passar o mouse, aperto ao tocar */
+.card {
+  animation: rise .55s cubic-bezier(.2, .8, .2, 1) both;
+  animation-delay: calc(var(--i, 0) * 55ms);
+  transition: background .2s, transform .25s cubic-bezier(.2, .8, .2, 1);
+}
+.card .icon { transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s; }
+.card:hover .icon { transform: translateY(-4px) scale(1.03); box-shadow: 0 10px 24px rgba(60, 64, 67, .25); }
+.card:active { transform: scale(.95); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(24px) scale(.96); } }
+
+/* Destaques: brilho que passa e leve zoom */
+.feature {
+  animation: rise .6s cubic-bezier(.2, .8, .2, 1) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+  transition: transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .3s;
+}
+.feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.28) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform .8s cubic-bezier(.2, .8, .2, 1);
+}
+.feature:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.feature:hover::after { transform: translateX(120%); }
+.feature:active { transform: scale(.98); }
+.feature .glyph {
+  position: absolute;
+  right: -20px;
+  top: -20px;
+  width: 180px;
+  height: 180px;
+  border-radius: 40px;
+  opacity: .22;
+  transform: rotate(-14deg);
+  background: center / cover no-repeat;
+  transition: transform .6s cubic-bezier(.2, .8, .2, 1);
+}
+.feature:hover .glyph { transform: rotate(-4deg) scale(1.1); }
+
+.tab { transition: background .25s, color .25s, border-color .25s, transform .15s; }
+.tab:active { transform: scale(.94); }
+
+/* Página do app: fundo com a cor do app, seções que aparecem ao rolar */
+.backdrop {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 520px;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 70% at 85% 10%, color-mix(in srgb, var(--app, var(--accent)) 30%, transparent), transparent 70%),
+    radial-gradient(50% 60% at 10% 0%, color-mix(in srgb, var(--app, var(--accent)) 14%, transparent), transparent 70%);
+  animation: fade-in 1s ease both;
+}
+@keyframes fade-in { from { opacity: 0; } }
+
+.hero .big-icon { animation: pop .6s cubic-bezier(.34, 1.56, .64, 1) both; }
+.hero h1, .hero .dev, .hero .cat, .stats, .actions { animation: rise .55s cubic-bezier(.2, .8, .2, 1) both; }
+.hero .dev { animation-delay: .05s; }
+.hero .cat { animation-delay: .08s; }
+.stats { animation-delay: .12s; }
+.actions { animation-delay: .18s; }
+@keyframes pop { from { opacity: 0; transform: scale(.6) rotate(-8deg); } }
+
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s, transform .6s cubic-bezier(.2, .8, .2, 1); }
+.reveal.in { opacity: 1; transform: none; }
+
+/* Botão Instalar: barra de progresso, check e confete */
+.btn { transition: background .2s, transform .15s, box-shadow .2s; }
+.btn:active { transform: scale(.96); }
+.btn-primary { box-shadow: 0 2px 6px color-mix(in srgb, var(--accent) 40%, transparent); }
+.btn-primary:hover { box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 45%, transparent); }
+.btn-install { position: relative; }
+.btn-install .label { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 8px; }
+.btn-install .bar {
+  position: absolute;
+  inset: 0;
+  background: var(--accent-dark);
+  transform-origin: left;
+  transform: scaleX(0);
+}
+.btn-install.loading .bar { animation: load 1.4s cubic-bezier(.4, 0, .2, 1) forwards; }
+.btn-install.done { background: var(--accent-dark); }
+.btn-install.done .check { animation: pop .45s cubic-bezier(.34, 1.56, .64, 1) both; }
+@keyframes load { to { transform: scaleX(1); } }
+
+.confetti {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 60;
+  animation: confetti .9s cubic-bezier(.2, .8, .2, 1) forwards;
+}
+@keyframes confetti {
+  to { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; }
+}
+
+.dialog[open] { animation: dialog-in .35s cubic-bezier(.34, 1.4, .64, 1) both; }
+.dialog[open]::backdrop { animation: fade-in .3s ease both; }
+@keyframes dialog-in { from { opacity: 0; transform: translateY(20px) scale(.94); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) {
+    animation-duration: .01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+#detail { position: relative; isolation: isolate; }
+.featured { overflow-y: hidden; padding: 8px 2px 16px; }
