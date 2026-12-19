@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pietro Store</title>
+  <meta name="description" content="Apps Android do Pietro para baixar e instalar.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <img src="assets/img/logo.svg" alt="" width="32" height="32">
+      <span>Pietro Store</span>
+    </a>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+      <input id="search" type="search" placeholder="Pesquisar apps" autocomplete="off">
+    </label>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+
+  <main class="container">
+    <section id="featured" class="featured" hidden></section>
+
+    <section>
+      <h2 class="section-title" id="list-title">Todos os apps</h2>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden>
+        <img src="assets/img/logo.svg" alt="" width="72" height="72">
+        <p id="empty-text">Nenhum app publicado ainda.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Apps distribuídos como APK, fora da Play Store. Para instalar, permita "instalar apps desconhecidos" para o navegador no Android.</p>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script>Store.renderHome();</script>
+</body>
+</html>

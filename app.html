@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pietro Store</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <img src="assets/img/logo.svg" alt="" width="32" height="32">
+      <span>Pietro Store</span>
+    </a>
+  </header>
+
+  <main class="container" id="detail"></main>
+
+  <dialog id="install-help" class="dialog">
+    <h3>Como instalar</h3>
+    <ol>
+      <li>Toque em <b>Instalar</b> para baixar o arquivo APK.</li>
+      <li>Abra o download. Se o Android pedir, permita <b>instalar apps desconhecidos</b> para o navegador.</li>
+      <li>Toque em <b>Instalar</b> na janela do sistema.</li>
+      <li>Para atualizar, baixe a versão nova e instale por cima: os dados do app são mantidos.</li>
+    </ol>
+    <form method="dialog"><button class="btn btn-text">Entendi</button></form>
+  </dialog>
+
+  <footer class="footer">
+    <p><a href="./">← Voltar para a loja</a></p>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script>Store.renderDetail();</script>
+</body>
+</html>
