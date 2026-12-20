@@ -504,3 +504,23 @@ img { display: block; }
 
 #detail { position: relative; isolation: isolate; }
 .featured { overflow-y: hidden; padding: 8px 2px 16px; }
+
+/* Rodapé: "Feito com ♥ por Pietro" */
+.footer .made { margin: 8px 0 0; font-size: 14px; color: var(--text); }
+.heart {
+  width: 16px;
+  height: 16px;
+  margin: 0 2px;
+  vertical-align: -3px;
+  fill: #e53935;
+  display: inline-block;
+  animation: beat 1.4s ease-in-out infinite;
+  transform-origin: center;
+}
+@keyframes beat {
+  0%, 40%, 100% { transform: scale(1); }
+  15% { transform: scale(1.25); }
+  25% { transform: scale(1.05); }
+  32% { transform: scale(1.2); }
+}
+@media (prefers-reduced-motion: reduce) { .heart { animation: none; } }
