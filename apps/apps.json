@@ -9,6 +9,47 @@
   },
   "apps": [
     {
+      "id": "subly",
+      "name": "Subly",
+      "category": "Finanças",
+      "icon": "apps/subly/icon.png",
+      "color": "#1B1257",
+      "featured": true,
+      "shortDescription": "Suas assinaturas, em controle. Veja quanto gasta por mês e quando vem cada cobrança.",
+      "description": "Netflix, Spotify, iFood Clube, Meli+, Amazon Prime, ChatGPT, academia, clube do livro, clube do vinho, pet shop: o Subly reúne todas as suas assinaturas e despesas recorrentes num só lugar.\n\nNa tela inicial você vê o gasto mensal equivalente (todas as periodicidades convertidas para mês), a projeção anual, as cobranças do mês, os próximos 30 dias e os testes gratuitos que estão terminando. O calendário mostra em que dia cai cada cobrança e as análises mostram gastos por categoria, evolução mês a mês e as assinaturas mais caras.\n\nCadastrar é rápido: escolha entre mais de 130 serviços populares no Brasil, já com logo e categoria, e informe só o valor. Funciona com qualquer periodicidade (semanal, quinzenal, mensal, bimestral, trimestral, semestral, anual ou personalizada) e calcula corretamente meses de 28 a 31 dias e anos bissextos.\n\nLembretes avisam no dia, 1, 3 ou 7 dias antes de cada cobrança. Você marca o que pagou, ignora o que não vai pagar e pausa ou cancela sem perder o histórico.\n\nSem login e sem servidor: todos os dados ficam no aparelho. Para trocar de celular, exporte um backup JSON e restaure no novo aparelho.",
+      "whatsNew": "Primeira versão: painel de gastos, catálogo com logos de mais de 130 serviços, calendário, análises, histórico de cobranças, lembretes, tema claro e escuro e backup JSON.",
+      "tags": [
+        "Assinaturas",
+        "Finanças pessoais",
+        "Sem login",
+        "Dados no aparelho",
+        "Offline"
+      ],
+      "version": "1.0.0",
+      "versionCode": 1,
+      "packageName": "app.subly",
+      "updated": "2026-12-20",
+      "minAndroid": "8.0",
+      "ageRating": "Livre",
+      "apk": "apps/subly/subly.apk",
+      "sha256": "703c6e1018aacfc32f5eb98f755b178adf965bfbd616fa0567c6c6b40b0c1eb4",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "WAKE_LOCK",
+        "ACCESS_NETWORK_STATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE"
+      ],
+      "screenshots": [
+        "apps/subly/screenshots/1.webp",
+        "apps/subly/screenshots/2.webp",
+        "apps/subly/screenshots/3.webp",
+        "apps/subly/screenshots/4.webp",
+        "apps/subly/screenshots/5.webp",
+        "apps/subly/screenshots/6.webp"
+      ]
+    },
+    {
       "id": "zelo",
       "name": "Zelo",
       "category": "Casa",
