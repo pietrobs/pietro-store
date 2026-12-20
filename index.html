@@ -2,47 +2,39 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pietro Store</title>
-  <meta name="description" content="Apps Android do Pietro para baixar e instalar.">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pietro Store · Apps Android da Pietro Labs</title>
+  <meta name="description" content="Baixe os apps Android independentes da Pietro Labs: APKs oficiais com versão, tamanho, permissões e SHA-256 de cada arquivo.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="application-name" content="Pietro Store">
+  <meta property="og:site_name" content="Pietro Labs · Pietro Store">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pietro Store · Apps Android da Pietro Labs">
+  <meta property="og:description" content="Baixe os apps Android independentes da Pietro Labs: APKs oficiais com versão, tamanho, permissões e SHA-256 de cada arquivo.">
+  <meta property="og:image" content="https://pietrobs.github.io/pietro-store/assets/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pietrobs.github.io/pietro-store/">
+  <meta property="og:url" content="https://pietrobs.github.io/pietro-store/">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="apps/apps.json" as="fetch" crossorigin>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./">
-      <img src="assets/img/logo.svg" alt="" width="32" height="32">
-      <span>Pietro Store</span>
-    </a>
-    <label class="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
-      <input id="search" type="search" placeholder="Pesquisar apps" autocomplete="off">
-    </label>
-  </header>
-
-  <nav class="tabs" id="tabs"></nav>
-
-  <main class="container">
-    <section id="featured" class="featured" hidden></section>
-
-    <section>
-      <h2 class="section-title" id="list-title">Todos os apps</h2>
-      <div id="grid" class="grid"></div>
-      <div id="empty" class="empty" hidden>
-        <img src="assets/img/logo.svg" alt="" width="72" height="72">
-        <p id="empty-text">Nenhum app publicado ainda.</p>
-      </div>
-    </section>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header" id="site-header"></header>
+  <main class="page" id="main" tabindex="-1">
+    <noscript><p>A Pietro Store precisa de JavaScript para listar os apps. O catálogo completo está em <a href="apps/apps.json">apps/apps.json</a>.</p></noscript>
   </main>
-
-  <footer class="footer">
-    <p>Apps distribuídos como APK, fora da Play Store. Para instalar, permita "instalar apps desconhecidos" para o navegador no Android.</p>
-    <p class="made">Feito com <svg class="heart" viewBox="0 0 24 24" aria-label="amor" role="img"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg> por Pietro</p>
-  </footer>
-
+  <footer class="site-footer" id="site-footer"></footer>
   <script src="assets/js/store.js"></script>
   <script>Store.renderHome();</script>
 </body>

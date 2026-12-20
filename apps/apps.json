@@ -1,7 +1,11 @@
 {
   "store": {
     "name": "Pietro Store",
-    "developer": "Pietro Schiavinato"
+    "brand": "Pietro Labs",
+    "tagline": "Independent apps & software",
+    "developer": "Pietro Schiavinato",
+    "developerUrl": "https://github.com/pietrobs",
+    "siteUrl": "https://pietrobs.github.io/pietro-store/"
   },
   "apps": [
     {
@@ -35,7 +39,9 @@
         "apps/mundo-do-dudu/screenshots/3.webp",
         "apps/mundo-do-dudu/screenshots/4.webp",
         "apps/mundo-do-dudu/screenshots/5.webp"
-      ]
+      ],
+      "permissions": [],
+      "banner": "apps/mundo-do-dudu/screenshots/1.webp"
     },
     {
       "id": "folio",
@@ -59,7 +65,15 @@
       "updated": "2026-12-18",
       "minAndroid": "11",
       "apk": "apps/folio/folio.apk",
-      "sha256": "e01449bcf27283e018b7f67accad43bba8c33d801344251115e10411b82a1960"
+      "sha256": "e01449bcf27283e018b7f67accad43bba8c33d801344251115e10411b82a1960",
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "POST_NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE",
+        "WAKE_LOCK"
+      ]
     },
     {
       "id": "venom",
@@ -89,6 +103,14 @@
         "apps/venom/screenshots/1.webp",
         "apps/venom/screenshots/2.webp",
         "apps/venom/screenshots/3.webp"
+      ],
+      "permissions": [
+        "INTERNET",
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "WAKE_LOCK"
       ]
     }
   ]

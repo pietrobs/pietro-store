@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" role="img" aria-labelledby="title">
+<title id="title">Pietro Labs</title>
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1769F5"/><stop offset=".27" stop-color="#168BFA"/><stop offset=".49" stop-color="#19C65B"/><stop offset=".68" stop-color="#F9D522"/><stop offset=".84" stop-color="#FF762D"/><stop offset="1" stop-color="#F12D55"/></linearGradient></defs>
+<path fill="url(#g)" fill-rule="evenodd" d="M112 54C112 24 145 6 171 21L405 157C445 180 445 238 405 261L199 380C184 389 166 394 148 394H148V448C148 482 121 506 88 506C55 506 28 482 28 448V116C28 82 54 54 88 54H112ZM148 135V293L339 203L148 93V135Z" transform="translate(8 2) scale(.48)"/>
+<text x="270" y="178" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="700" letter-spacing="-5" fill="#171B24">Pietro</text><text x="584" y="178" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="400" letter-spacing="-5" fill="#737B87">Labs</text>
+</svg>

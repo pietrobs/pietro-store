@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pietrobs.github.io/pietro-store/sitemap.xml
