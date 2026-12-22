@@ -9,6 +9,37 @@
   },
   "apps": [
     {
+      "id": "fuzue",
+      "name": "Fuzuê",
+      "category": "Jogos",
+      "icon": "apps/fuzue/icon.png",
+      "color": "#4A1A8C",
+      "featured": true,
+      "banner": "apps/fuzue/banner.webp",
+      "shortDescription": "O apresentador automático da festa da família: sorteia jogos, chama quem joga e marca os pontos.",
+      "description": "O Fuzuê transforma o celular no apresentador da festa. Cadastre a família com foto, divida em equipes e deixe o app conduzir: ele escolhe o próximo jogo, sorteia quem participa de forma equilibrada, controla o tempo e marca os pontos.\n\nSão 9 jogos: Mímica, Quiz, Desafio Relâmpago, Pergunta para Todos, Palavra Proibida, Quem Sou Eu (com fotos), Quanto Custa? (80 produtos reais com preço de loja brasileira), Cante a Música e Mais Próximo Ganha. Entre as rodadas aparecem Bônus de Equipe, ranking de quem mais pontuou e a Invasão, que embaralha o placar.\n\nDá para incluir quem chegou atrasado, pausar, recomeçar e reaproveitar participantes de festas anteriores. Para adultos, há um modo opcional valendo shots em vez de pontos, com confirmação de 18+.\n\nFunciona sem internet, sem login e sem anúncios. As fotos e os dados ficam só no aparelho e podem ser apagados a qualquer momento.",
+      "whatsNew": "Primeira versão: 9 jogos, Bônus de Equipe, ranking, catálogo do Quanto Custa? com 80 produtos, fotos no Quem Sou Eu e modo Shots para adultos.",
+      "tags": [
+        "Festa",
+        "Família",
+        "Natal",
+        "Offline",
+        "Sem login",
+        "Dados no aparelho"
+      ],
+      "version": "1.0.0",
+      "versionCode": 10,
+      "packageName": "app.fuzue",
+      "updated": "2026-12-21",
+      "minAndroid": "8.0",
+      "ageRating": "Livre (modo Shots opcional: 18+)",
+      "apk": "apps/fuzue/fuzue.apk",
+      "sha256": "2e9fae435582396f5f8225fafcf0a2f15d15aa4f0f4ef9c828287638145b6bd6",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    {
       "id": "subly",
       "name": "Subly",
       "category": "Finanças",
