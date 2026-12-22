@@ -28,15 +28,25 @@
         "Dados no aparelho"
       ],
       "version": "1.0.0",
-      "versionCode": 10,
+      "versionCode": 11,
       "packageName": "app.fuzue",
       "updated": "2026-12-21",
       "minAndroid": "8.0",
       "ageRating": "Livre (modo Shots opcional: 18+)",
       "apk": "apps/fuzue/fuzue.apk",
-      "sha256": "2e9fae435582396f5f8225fafcf0a2f15d15aa4f0f4ef9c828287638145b6bd6",
+      "sha256": "9cff4c241211459cf48dcd48f8efb0c2c0b1d97baba9888dd218a5337bfeeb0c",
       "permissions": [
         "CAMERA"
+      ],
+      "screenshots": [
+        "apps/fuzue/screenshots/1.webp",
+        "apps/fuzue/screenshots/2.webp",
+        "apps/fuzue/screenshots/3.webp",
+        "apps/fuzue/screenshots/4.webp",
+        "apps/fuzue/screenshots/5.webp",
+        "apps/fuzue/screenshots/6.webp",
+        "apps/fuzue/screenshots/7.webp",
+        "apps/fuzue/screenshots/8.webp"
       ]
     },
     {
