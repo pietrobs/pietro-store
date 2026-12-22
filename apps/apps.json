@@ -9,6 +9,44 @@
   },
   "apps": [
     {
+      "id": "barchi-cookbook",
+      "name": "Barchi Cookbook",
+      "category": "Culinária",
+      "icon": "apps/barchi-cookbook/icon.png",
+      "color": "#626b50",
+      "featured": true,
+      "shortDescription": "O livro de receitas da Família Barchi, para folhear no celular.",
+      "description": "Cada receita conta uma história, cada história guarda uma pessoa. O Barchi Cookbook traz para o celular o livro de receitas da Família Barchi: 24 receitas, com o nome de quem ensinou cada uma.\n\nVire as páginas como num livro de papel, arrastando o dedo ou tocando nas setas. Se preferir ir direto, busque por nome, pessoa ou ingrediente.\n\nToque em Favoritar para marcar uma receita com uma fita e encontrá-la depois em Favoritas. Toque em Enviar para mandar a receita como imagem no WhatsApp.\n\nFeito para todas as idades: botões grandes, cinco tamanhos de letra e cinco visuais para o livro.\n\nFunciona sem internet, sem login e sem anúncios. Suas favoritas ficam no aparelho.",
+      "whatsNew": "Primeira versão: livro com virada de página, busca, favoritas, envio de receitas como imagem no WhatsApp, tamanho da letra e cinco visuais.",
+      "tags": [
+        "Receitas",
+        "Família",
+        "Offline",
+        "Sem anúncios",
+        "Letra grande"
+      ],
+      "version": "1.0.0",
+      "versionCode": 1,
+      "packageName": "app.barchi.cookbook",
+      "updated": "2026-12-22",
+      "minAndroid": "8.0",
+      "ageRating": "Livre",
+      "apk": "apps/barchi-cookbook/barchi-cookbook.apk",
+      "sha256": "25e8f3077f0e622bbd604cf8957bc4fe1dfa4d15ccbecd956d07b901dec4927d",
+      "permissions": [
+        "INTERNET"
+      ],
+      "screenshots": [
+        "apps/barchi-cookbook/screenshots/1.webp",
+        "apps/barchi-cookbook/screenshots/2.webp",
+        "apps/barchi-cookbook/screenshots/3.webp",
+        "apps/barchi-cookbook/screenshots/4.webp",
+        "apps/barchi-cookbook/screenshots/5.webp",
+        "apps/barchi-cookbook/screenshots/6.webp",
+        "apps/barchi-cookbook/screenshots/7.webp"
+      ]
+    },
+    {
       "id": "fuzue",
       "name": "Fuzuê",
       "category": "Jogos",
